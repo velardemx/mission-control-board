@@ -1,0 +1,14 @@
+{
+  "tasks": [
+    {
+      "id": "bienvenida",
+      "title": "👋 Bienvenido a Mission Control",
+      "description": "Este es tu board de tareas personal. Aquí puedes gestionar tus proyectos de los mototaxis y más.",
+      "status": "backlog",
+      "project": "personal",
+      "tags": ["bienvenida"],
+      "priority": "medium",
+      "createdAt": "2026-03-05T17:30:00Z"
+    }
+  ]
+}
