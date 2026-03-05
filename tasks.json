@@ -2,13 +2,58 @@
   "tasks": [
     {
       "id": "bienvenida",
-      "title": "👋 Bienvenido a Mission Control",
-      "description": "Este es tu board de tareas personal. Aquí puedes gestionar tus proyectos de los mototaxis y más.",
+      "title": "👋 Bienvenido a tu Mission Control",
+      "description": "Este es tu board personal para gestionar los mototaxis y proyectos. Puedes editar las tareas aquí o desde Telegram.",
       "status": "backlog",
       "project": "personal",
       "tags": ["bienvenida"],
+      "priority": "high",
+      "createdAt": "2026-03-05T17:35:00Z"
+    },
+    {
+      "id": "mantenimiento-unidades",
+      "title": "🔧 Revisión de unidades",
+      "description": "Revisar estado de las 15 unidades de mototaxi",
+      "status": "backlog",
+      "project": "mototaxis",
+      "tags": ["mantenimiento"],
+      "priority": "high",
+      "createdAt": "2026-03-05T17:35:00Z"
+    },
+    {
+      "id": "pagos-conductores",
+      "title": "💰 Pagos de semana",
+      "description": "Calcular y realizar pagos a conductores",
+      "status": "backlog",
+      "project": "mototaxis",
+      "tags": ["finanzas"],
       "priority": "medium",
-      "createdAt": "2026-03-05T17:30:00Z"
+      "createdAt": "2026-03-05T17:35:00Z"
+    },
+    {
+      "id": "combustible",
+      "title": "⛽ Repostar combustible",
+      "description": "Verificar niveles de combustible",
+      "status": "backlog",
+      "project": "mototaxis",
+      "tags": ["operacion"],
+      "priority": "medium",
+      "createdAt": "2026-03-05T17:35:00Z"
+    },
+    {
+      "id": "app-mototaxi",
+      "title": "📱 App de mototaxis",
+      "description": "Continuar desarrollo de la app",
+      "status": "backlog",
+      "project": "proyectos",
+      "tags": ["desarrollo"],
+      "priority": "low",
+      "createdAt": "2026-03-05T17:35:00Z"
     }
+  ],
+  "projects": [
+    { "id": "mototaxis", "name": "Mototaxis", "color": "#f59e0b", "icon": "🚕" },
+    { "id": "proyectos", "name": "Proyectos", "color": "#3b82f6", "icon": "📱" },
+    { "id": "personal", "name": "Personal", "color": "#8b5cf6", "icon": "👤" }
   ]
 }
